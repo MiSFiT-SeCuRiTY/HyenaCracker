@@ -1,5 +1,8 @@
 <div align="center">
-  
+
+<img width="2048" height="768" alt="HyenaCracker_ Noir Password Recovery" src="https://github.com/user-attachments/assets/fa62cabd-72a8-4611-b10c-debfe8557716" />
+
+ 
 # 🐾 HyenaCracker v1.0.0
 
 </div>
