@@ -25,7 +25,7 @@ It combines a simple graphical interface with wordlist attacks, hashcat GPU acce
 
 # 📥 Download
 
-**Release asset:** `HyenaCracker-Portable-win64.zip`
+**Release asset:** [HyenaCracker-Portable-win64.zip](https://github.com/MiSFiT-SeCuRiTY/HyenaCracker/releases/)
 
 | | |
 |---|---|
